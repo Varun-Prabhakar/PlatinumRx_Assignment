@@ -1,33 +1,4 @@
 
-# PlatinumRx Data Analyst Assignment  
-Prepared by **Varun Prabhakar**
-
-This repository contains my complete submission for the PlatinumRx Data Analyst Assignment, including SQL scripts, Python scripts, and the spreadsheet link as required.
-
----
-
-##  Repository Structure
-
-PlatinumRx_Assignment/
-│
-├── SQL/
-│ ├── 01_Hotel_Schema_Setup.sql
-│ ├── 02_Hotel_Queries.sql
-│ ├── 03_Clinic_Schema_Setup.sql
-│ └── 04_Clinic_Queries.sql
-│
-├── Python/
-│ ├── 01_Time_Converter.py
-│ └── 02_Remove_Duplicates.py
-│
-├── Spreadsheets/
-│ └── Spreadsheet_Link.txt # Contains public Google Sheet link
-│
-└── README.md
-
-yaml
-Copy code
-
 ---
 
 ##  SQL Section  
@@ -98,4 +69,4 @@ A short screen recording (hosted on Google Drive) demonstrates:
 ---
 
 Thank you for reviewing my assignment.  
-— **Varun Prabhakar**
+— **Mokkapati Varun Prabhakar**
