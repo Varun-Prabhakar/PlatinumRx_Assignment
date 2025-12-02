@@ -56,15 +56,15 @@ A short screen recording (hosted on Google Drive) demonstrates:
 - Spreadsheet formulas  
 - Google Doc answers  
 
-(Drive link provided separately in the submission form.)
+Drive link : https://drive.google.com/file/d/1HIixbvvaYX6fHTGbYGVbfdMUDzpTp6J_/view?usp=drive_link
 
 ---
 
-## ✔ Submission includes
-- GitHub Repository  
-- Google Spreadsheet (public viewer access)  
-- Word Document (Google Doc with answers)  
-- Screen Recording  
+##  Submission includes
+- GitHub Repository : https://github.com/Varun-Prabhakar/PlatinumRx_Assignment
+- Google Spreadsheet : https://docs.google.com/spreadsheets/d/1zd3C42VQIco_zhWizF2rKlHepvw2zSD_9f8ZunVEA8A/edit?usp=sharing
+- Word Document : https://docs.google.com/document/d/1PGYEZPBhQ4_CSOiyeJ-TNolp6rUYug6nFAa2ecxbYn0/edit?usp=sharing 
+- Screen Recording : https://drive.google.com/file/d/1HIixbvvaYX6fHTGbYGVbfdMUDzpTp6J_/view?usp=drive_link
 
 ---
 
